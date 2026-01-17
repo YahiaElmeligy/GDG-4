@@ -1,0 +1,186 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background:#000;
+    color:#fff;
+}
+
+
+.header{
+    height:100vh;
+    background:url("../images/background.png") center/cover no-repeat;
+    position:relative;
+}
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    padding:20px 50px;
+}
+
+.navbar ul{
+    list-style:none;
+    display:flex;
+}
+
+.navbar li{
+    margin-left:20px;
+}
+
+.navbar a{
+    color:#fff;
+    text-decoration:none;
+}
+
+.header-content{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    text-align:center;
+}
+
+.header-content .text{
+    font-style:italic;
+    font-size:22px;
+}
+
+.header-content h1{
+    font-size:80px;
+}
+
+
+
+.collection{
+    display:flex;
+    padding: 50px;
+}
+
+.left{
+    background:#ffe6ea;
+    display:flex;
+    padding:20px;
+    color:#000;
+}
+
+.left img{
+    width: 220px;
+}
+
+.left button{
+    background:#e91e63;
+    border:none;
+    color:#fff;
+    padding:8px 20px;
+    border-radius:20px;
+}
+
+.right{
+    margin-left: 40px;
+}
+
+.right .lorem2{
+    color:#e91e63;
+}
+
+
+
+.offers{
+    padding:50px;
+}
+
+.cards{
+    display:flex;
+    justify-content:space-between;
+}
+
+.card{
+    background:#111;
+    width:30%;
+    border-radius:20px;
+    overflow:hidden;
+    text-align:center;
+}
+
+.card img{
+    width:100%;
+    height:450px;
+    object-fit:cover;
+}
+
+.subcard{
+    position: relative;
+    overflow: hidden;
+}
+
+.subcard img{
+    transition: all 1s;
+}
+
+.layer{
+    background-color: rgba(0, 0, 0, 0.499);
+    position: absolute;
+    top: 100%;
+    height: 100%;
+    border-radius: 20px;
+    padding: 15px;
+    transition: all 1s ease-in;
+}
+
+.subcard:hover .layer{
+    top: 0;
+}
+
+.subcard:hover img{
+    transform: scale(1.2);
+}
+
+
+.price span{
+    margin: 20px;
+    font-size: 25px;
+}
+
+.card button{
+    background:#e91e63;
+    border:none;
+    padding: 20px;;
+    color:#fff;
+    border-radius:20px;
+    margin-block: 20px;
+
+}
+
+
+
+.sec4{
+    height: 350px;
+    background-image: url(../images/lizzie-BqYoSL76lGo-unsplash\ 2.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+.sec4 img{
+    width:100%;
+    height:300px;
+    object-fit:cover;
+}
+
+
+footer{
+    display:flex;
+    justify-content:space-around;
+    padding:50px;
+    background:#000;
+}
+
+.footer h3{
+    margin-bottom:15px;
+}
